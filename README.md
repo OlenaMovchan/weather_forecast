@@ -27,8 +27,8 @@ To run this project, you need the following installed on your machine:
 1.  **Clone the Repository:**
 
     ```bash
-    git clone 
-    cd 
+    git clone https://github.com/OlenaMovchan/weather_forecast.git
+    cd weather_forecast/
     ```
 
 2.  **Obtain Your API Key:**
